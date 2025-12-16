@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ken Carson — Chaos</title>
+
+<style> 
+
+body {
+    margin: 0;
+    background: black;
+    color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    overflow-x: hidden;
+}
+
+@keyframes glitch {
+    0% { text-shadow: 2px 2px red; }
+    25% { text-shadow: -2px -2px crimson; }
+    50% { text-shadow: 2px -2px red; }
+    75% { text-shadow: -2px 2px darkred; }
+    100% { text-shadow: 2px 2px red; }
+}
+
+@keyframes shake {
+    0% { transform: translate(0); }
+    25% { transform: translate(2px, -2px); }
+    50% { transform: translate(-2px, 2px); }
+    75% { transform: translate(2px, 2px); }
+    100% { transform: translate(0); }
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px solid red;
+}
+
+h1 {
+    font-size: 56px;
+    color: red;
+    animation: glitch 0.3s infinite;
+}
+
+nav a {
+    margin: 0 20px;
+    color: crimson;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+img {
+    width: 320px;
+    border: 3px solid red;
+    box-shadow: 0 0 40px red;
+    animation: shake 0.15s infinite;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid red;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>KEN CARSON</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="chaos.html">Chaos</a>
+        <a href="links.html">Links</a>
+    </nav>
+</header>
+
+<main>
+    <h2>LORD OF CHAOS</h2>
+    <img src="images/ken.jpg" alt="Ken Carson">
+    <p>Rage beats. Distortion. Control through chaos.</p>
+</main>
+
+<footer>
+    Tarasov Timofey
+</footer>
+
+</body>
+</html>
